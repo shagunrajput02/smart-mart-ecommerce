@@ -1,4 +1,5 @@
 package com.examly.springapp.controller;
+import com.examly.springapp.service.OtpService;
 
 import java.util.HashMap;
 import java.util.List;
@@ -28,13 +29,14 @@ public class UserController {
 
    private final UserServiceImpl userService;
    private final JwtUtils jwtUtils;
+   private final OtpService otpService;
 
-   // Constructor injection
-   public UserController(UserServiceImpl userService, JwtUtils jwtUtils) {
+      // Constructor injection
+   public UserController(UserServiceImpl userService, JwtUtils jwtUtils, OtpService otpService) {
        this.userService = userService;
        this.jwtUtils = jwtUtils;
+       this.otpService = otpService;
    }
-
     
     
 @PostMapping("/register")
@@ -65,7 +67,9 @@ public class UserController {
 
             return new ResponseEntity<>(loginDTO, HttpStatus.OK);
          } catch (Exception e) {
-            return ResponseEntity.status(400).body(e);
+            Map<String, String> error = new HashMap<>();
+            error.put("message", "Invalid username or password");
+            return ResponseEntity.status(HttpStatus.UNAUTHORIZED).body(error);
          }
       }
 
@@ -102,7 +106,11 @@ public class UserController {
    @PostMapping("/update-password")
       public ResponseEntity<Map<String, String>> updatePassword(@RequestBody PasswordUpdateRequest request) {
          Optional<User> userOptional = userService.findByEmail(request.getEmail());
-         System.out.println("The method is called");
+         if (!otpService.consumeVerified(request.getEmail())) {
+            Map<String, String> denied = new HashMap<>();
+            denied.put("error", "OTP verification required before resetting the password");
+            return ResponseEntity.status(HttpStatus.FORBIDDEN).body(denied);
+         }
 
          if (userOptional.isEmpty()) { 
             Map<String, String> errorResponse = new HashMap<>();
