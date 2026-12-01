@@ -1,0 +1,74 @@
+.wishlist-container {
+  max-width: 900px;
+  margin: auto;
+  padding: 20px;
+  text-align: center;
+  border: 1px solid #FFBA49;
+}
+
+.wishlist-item {
+  display: flex;
+  align-items: center;
+  border: 1px solid #ddd;
+  margin: 10px 0;
+  padding: 15px;
+  border-radius: 5px;
+  background-color: #f9f9f9;
+  transition: 0.3s ease-in-out;
+  border : 2px solid #FFBA49;
+}
+
+.wishlist-item:hover {
+  background-color: #f1f1f1;
+}
+
+.product-image {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-right: 20px;
+}
+
+.product-details {
+  flex-grow: 1;
+  text-align: left;
+}
+
+.btn {
+  margin-right: 10px;
+  padding: 8px 12px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.btn-primary {
+  background-color: #FFBA49;
+  color: white;
+  border: none;
+}
+
+.btn-primary:hover {
+  background: linear-gradient(to right , black , #FFBA49);
+  
+}
+
+.btn-danger {
+  background-color: #dc3545;
+  color: white;
+  border: none;
+}
+
+.btn-danger:hover {
+  background-color: #b02a37;
+}
+
+.empty-message {
+  font-size: 18px;
+  font-weight: bold;
+  color: #555;
+}
+
+.wishlist-container h2{
+  color: #FFBA49;
+}

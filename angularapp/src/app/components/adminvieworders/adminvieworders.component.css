@@ -1,0 +1,173 @@
+/* General Styles */
+.admin-view-orders {
+  font-family: Arial, sans-serif;
+  padding: 20px;
+  background-color: #f9f9f9;
+}
+
+h1, h2 {
+  color: #333;
+  text-align: center;
+}
+
+/* Table Styles */
+table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  margin-bottom: 20px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  border-radius: 8px;
+  overflow: hidden; /* Ensures rounded corners are visible */
+}
+
+table th {
+  background-color: #007bff; /* Blue background for headers */
+  background-color: #ffba49;
+  color: white; /* White text */
+  padding: 12px;
+  text-align: center; /* Center-aligns header text */
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  border-bottom: 2px solid #ffffff; /* Adds a white separation line */
+}
+
+table td {
+  border: 1px solid #ddd;
+  padding: 12px;
+  text-align: center; /* Center-aligns cell text */
+  color: black; /* Makes text in table cells black */
+  align-content: center;
+  align-items: center;
+  justify-content: center; 
+}
+
+table tr:nth-child(even) {
+  background-color: #f2f2f2; /* Alternate row background */
+}
+
+table tr:hover {
+  background-color: #ddd; /* Highlight row on hover */
+  transition: background-color 0.3s ease;
+}
+
+/* Button Styles */
+button {
+  background-color: #ff4d4d; /* Red color for delete button */
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 14px; /* Matches dropdown font size */
+  margin: 4px 2px;
+  cursor: pointer;
+  border-radius: 4px;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+  width: auto; /* Consistent size between button and dropdown */
+}
+
+button:hover {
+  background-color: #e60000; /* Darker red on hover */
+  transform: scale(1.05);
+}
+
+/* Dropdown Styles */
+select {
+  padding: 10px 20px; /* Matches button padding */
+  font-size: 14px; /* Matches button font size */
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  background-color: #ffffff;
+  color: #333;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+  width: auto; /* Matches button width */
+  border: 2px solid #ffba49;
+}
+
+select:focus {
+  border-color: #007bff;
+  box-shadow: 0 0 5px rgba(0, 123, 255, 0.5); /* Blue glow effect */
+  outline: none;
+}
+
+select:hover {
+  background-color: #f2f2f2;
+}
+
+option {
+  background-color: #f9f9f9;
+  /* color: black; */
+}
+
+/* Hover Effects for Table and Dropdown */
+table tr{
+  border : 1px solid #ffba49;
+}
+
+table tr:hover {
+  background-color: #ddd;
+}
+
+select:hover,
+button:hover {
+  transform: scale(1.05);
+}
+
+/* Dynamic Status Colors */
+.status-pending {
+  color: #ffc107; /* Bootstrap yellow (golden) */
+}
+
+.status-completed {
+  color: #28a745; /* Bootstrap green */
+}
+
+.status-cancelled {
+  color: #dc3545; /* Bootstrap red */
+}
+
+.status-shipped {
+  color: #007bff; /* Bootstrap blue */
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  table {
+    font-size: 14px;
+  }
+
+  button {
+    font-size: 12px;
+    padding: 8px 16px;
+  }
+
+  select {
+    font-size: 12px;
+    padding: 8px 16px; /* Matches button padding for small screens */
+  }
+}
+
+ul{
+  margin: 0px;
+  padding: auto;
+  padding-right: 5px;
+  padding-left: 5px;
+
+  justify-content: center;
+  align-items: center; /* Vertically centers content */
+  text-align: center;
+}
+
+.distance{
+  gap: 5px;
+}
+
+button:disabled{
+  background-color: #b0b0b0;
+  color: #ffffff;
+  cursor: not-allowed;
+  opacity: 0.6;
+}

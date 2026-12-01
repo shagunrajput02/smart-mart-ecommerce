@@ -1,0 +1,63 @@
+/* Blur background when modal appears */
+body{
+    margin: 0;
+    padding: 0;
+}
+.blur-background {
+    filter: blur(5px);
+    pointer-events: none;
+}
+
+/* Logout confirmation box styling */
+.logout-modal {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: white;
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    z-index: 1000;
+}
+
+.modal-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.modal-content button {
+    margin: 10px;
+}
+
+/* Background blur effect */
+body.modal-active {
+    backdrop-filter: blur(5px);
+}
+
+/* Dropdown customization */
+.dropdown-custom {
+    display: flex;
+    flex-direction: column;
+}
+
+.dropdown-custom a {
+    width: 100%;
+    text-align: center;
+}
+
+/* Smooth Dropdown Close */
+.nav-item:hover .dropdown-menu {
+    display: block;
+}
+
+.nav-link:hover {
+    color: #ffcc00 !important; /* Change text color */
+    background-color: rgba(255, 255, 255, 0.1); /* Add light background */
+    transition: 0.3s ease-in-out; /* Smooth transition */
+}
+.yes{
+    background: #FFB449;
+}

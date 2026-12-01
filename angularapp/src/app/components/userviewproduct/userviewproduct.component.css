@@ -1,0 +1,159 @@
+/* Main Container */
+.container {
+    max-width: 90%;
+    margin: 20px auto;
+    padding: 20px;
+    text-align: center;
+    border: 1.5px solid #FFBf49;
+  }
+  
+  /* Category Filter */
+  label {
+    font-weight: bold;
+    margin-right: 10px;
+  }
+
+  /* Fullscreen overlay form */
+.overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000; /* Ensures it appears above everything else */
+  }
+  
+  #categoryFilter {
+    color: black;
+    padding: 8px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 16px;
+    margin-bottom: 20px;
+    box-shadow: 0px 2px 4px rgba(0, 0, 0, 0.1);
+  }
+  
+  /* Product Grid Container */
+  .product-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); /* Flexible grid */
+    gap: 20px;
+    padding: 20px;
+    justify-content: center;
+    border: 1px solid #000;
+  }
+  
+  /* Product Card */
+  .product {
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background: #f9f9f9;
+    padding: 15px;
+    text-align: center;
+    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+    border: 1px solid #FFBA49;
+  }
+  
+  .product:hover {
+    transform: scale(1.05);
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+  }
+  
+  /* Product Image */
+  .product-image {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin: 10px 0;
+  }
+  
+  /* Product Information */
+  .product h2 {
+    font-size: 20px;
+    color: #333;
+    margin-bottom: 10px;
+  }
+  
+  .product p {
+    font-size: 14px;
+    color: #555;
+  }
+  
+  /* Buttons */
+  button {
+    padding: 8px 12px;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: 0.3s;
+    font-size: 14px;
+  }
+  
+  button:hover {
+    opacity: 0.8;
+  }
+  
+  /* Add to Cart Button (Green Color) */
+ button.add-to-cart {
+    background-color: #28a745; /* Green */
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+  
+  button.add-to-cart:hover {
+    background-color: #218838; /* Darker Green */
+  }
+  
+  button:nth-child(1):hover {
+    background-color: palevioletred;
+  }
+  
+  /* Quantity Buttons */
+  button:nth-child(2), button:nth-child(3) {
+    background-color: #28a745;
+    color: white;
+  }
+  
+  button:nth-child(2):hover, button:nth-child(3):hover {
+    background-color: #218838;
+  }
+  
+  /* Quantity Information */
+  .product div p {
+    font-weight: bold;
+    color: #333;
+    margin-top: 10px;
+  }
+  
+  /* Wishlist Button */
+  .wishlist-btn {
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 20px;
+  }
+  
+  .wishlist-btn .liked {
+    color: red;
+  }
+  
+  .btn{
+    background: #FFBA49;
+  }
+
+  .wish{
+    background: pink;
+  }
+
+  .cart:hover{
+    background: linear-gradient(to right, black, #FFBA49);
+  }

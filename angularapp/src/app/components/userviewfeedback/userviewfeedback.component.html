@@ -1,0 +1,60 @@
+<div class="container">
+  <h2>My Feedback</h2>
+
+  <table *ngIf="feedbacks.length > 0; else noData" class="table table-striped">
+    <thead>
+      <tr>
+        <th>S.No</th>
+        <th>Product</th>
+        <th>Feedback</th>
+        <th>Rating</th>
+        <th>Actions</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let feedback of feedbacks; let i = index">
+        <td>{{ i + 1 }}</td>
+        <td>{{ feedback.product?.name }}</td>
+        <td>{{ feedback.message }}</td>
+        <td>{{ feedback.rating }}</td>
+        <td>
+          <button (click)="selectFeedback(feedback)" class="btn edit">Edit</button>
+          <button (click)="confirmDelete(feedback)" class="btn btn-danger" style="margin-left: 0.8em;">Delete</button>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+
+  <ng-template #noData>
+    <p>No data found</p>
+  </ng-template>
+
+  <!-- Delete Confirmation Modal -->
+  <div *ngIf="feedbackToDelete" class="modal">
+    <div class="modal-content">
+      <h3>Are you sure you want to delete this feedback?</h3>
+      <button (click)="deleteFeedback()" class="btn btn-danger" style="margin-bottom: 0.8em;">Yes, Delete</button>
+      <button (click)="cancelDelete()" class="btn btn-secondary">Cancel</button>
+    </div>
+  </div>
+
+  <!-- Edit Feedback Modal -->
+  <div *ngIf="selectedFeedback" class="modal">
+    <div class="modal-content">
+      <h3>Edit Feedback</h3>
+      <input [(ngModel)]="selectedFeedback.message" placeholder="Enter feedback" />
+      <input 
+        type="number" 
+        [(ngModel)]="selectedFeedback.rating" 
+        placeholder="Rating" 
+        (input)="checkRating()"
+        min = "1"
+        max = "5" 
+      />
+      <p *ngIf="ratingError" style="color: red;">Rating must not exceed 5.</p>
+      <button (click)="updateFeedback(selectedFeedback)" class="btn edit" style="margin-bottom: 0.8em;" [disabled]="ratingError">Save</button>
+      <button (click)="clearSelection()" class="btn btn-secondary">Cancel</button>
+    </div>
+  </div>
+  
+</div>

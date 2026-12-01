@@ -1,0 +1,199 @@
+body {
+  font-family: 'Arial', sans-serif;
+  background-color: #ffffff; /* Light background */
+  color: #333;
+  margin: 0;
+  padding: 0;
+}
+
+.cart-list {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+}
+
+.cart-item {
+  border: 1px solid #ddd;
+  padding: 20px;
+  margin: 20px;
+  width: 320px;
+  box-sizing: border-box;
+  text-align: center;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  border-radius: 12px;
+  background: linear-gradient(135deg, #ffffff, #ffe0b2); /* Bright gradient with orange */
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.cart-item:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+.cart-summary {
+  margin: 20px;
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #ffffff, #ffe0b2); /* Bright gradient with orange */
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.order-popup {
+  color: green;
+  font-weight: bold;
+  margin-top: 20px;
+}
+
+.cart-item {
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.item-image img {
+  width: 100px;
+  height: 100px;
+  margin-right: 20px;
+  border-radius: 12px;
+  transition: transform 0.3s;
+}
+
+.item-image img:hover {
+  transform: scale(1.1);
+}
+
+.item-details {
+  flex-grow: 1;
+  text-align: left;
+}
+
+.quantity-container {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.quantity-container button {
+  background-color: #ff9800; /* Bright orange */
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.quantity-container button:hover {
+  background-color: #e68900;
+}
+
+.summary-container {
+  margin-top: 20px;
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #ffffff, #ffe0b2); /* Bright gradient with orange */
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.summary-container:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+.error-message {
+  color: red;
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+textarea {
+  width: 100%;
+  height: 80px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  padding: 10px;
+  box-sizing: border-box;
+  transition: border-color 0.3s;
+}
+
+textarea:focus {
+  border-color: #ff9800; /* Bright orange */
+}
+
+.cart-summary,
+.summary-container,
+.order-popup {
+  color: black; /* Apply black color to all text within these containers */
+}
+
+.cart-summary h2,
+.cart-summary ul,
+.cart-summary li,
+.cart-summary .item-details h3,
+.cart-summary .item-details p,
+.cart-summary .item-details button,
+.summary-container h3,
+.summary-container p,
+.summary-container label,
+.summary-container textarea,
+.summary-container button,
+.order-popup {
+  color: black; /* Ensure all text elements have black color */
+}
+
+button {
+  background-color: #ff9800; /* Bright orange */
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+button:hover {
+  background-color: #e68900;
+}
+.order-popup {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-color: #4caf50; /* Green for success */
+  color: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.5);
+  text-align: center;
+  font-size: 18px;
+  z-index: 1000;
+  opacity: 0; /* Start as invisible */
+}
+
+.animated-popup {
+  animation: fadeInScale 1s ease-in-out, fadeOut 3s ease-out forwards; /* Animation sequence */
+}
+
+@keyframes fadeInScale {
+  0% {
+    transform: translate(-50%, -50%) scale(0.8); /* Start smaller */
+    opacity: 0; /* Invisible */
+  }
+  100% {
+    transform: translate(-50%, -50%) scale(1); /* Full size */
+    opacity: 1; /* Fully visible */
+  }
+}
+
+@keyframes fadeOut {
+  0% {
+    opacity: 1; /* Fully visible */
+  }
+  100% {
+    opacity: 0; /* Fades out */
+  }
+}

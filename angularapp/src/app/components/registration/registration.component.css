@@ -1,0 +1,116 @@
+/* General styling */
+body {
+  overflow-x: hidden;
+  /* font-family: 'Roboto', sans-serif; Clean and modern font style */
+}
+
+/* Center the form */
+.registrationForm {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 3em;
+}
+
+.form-container {
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(10px); /* Blur effect */
+  -webkit-backdrop-filter: blur(10px); /* Safari support */
+  padding: 20px; /* Adjusted padding for spaciousness */
+  border-radius: 15px; /* Rounded corners for a softer look */
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.25); /* Slightly deeper shadow */
+  width: 100%;
+  max-width: 500px; /* Controlled width */
+}
+
+/* Heading styling */
+h2 {
+  text-align: center;
+  margin-bottom: 15px;
+  /* font-family: 'Poppins', sans-serif; Stylish font for headings */
+  font-size: 24px;
+  font-weight: bold;
+  color: black; /* Heading color */
+}
+
+/* Form group styling */
+.form-group {
+  margin-bottom: 15px; /* Spacing between form elements */
+}
+
+.form-control {
+  width: 100%;
+  padding: 10px; 
+  margin-top: 5px;
+  border-radius: 10px;
+  border: 1px solid black;
+  font-family: 'Arial', sans-serif;
+  font-size: 14px;
+  color: #333; 
+  background: rgba(255, 255, 255, 0.2); /* Same semi-transparent background as form-container */
+  backdrop-filter: blur(10px); /* Blur effect for input fields */
+  -webkit-backdrop-filter: blur(10px); /* Safari support for input fields */
+}
+
+.text-danger {
+  color: red;
+  font-size: 0.875em;
+  font-weight: bold; /* Bold text for clarity */
+}
+
+/* Register button with gradient effect and hover enhancements */
+.btn-primary {
+  width: 50%;
+  padding: 10px;
+  border: none;
+  border-radius: 8px; /* More prominent rounding */
+  background: linear-gradient(to right, #FFBA49, black); /* Gradient color */
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out, background 0.3s; /* Smooth hover transitions */
+  font-family: 'Montserrat', sans-serif; /* Stylish font for buttons */
+}
+
+.btn-primary:hover {
+  transform: scale(1); /* Slight zoom effect */
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.3); /* Shadow effect for depth */
+  background: linear-gradient(to left, #FFBA49, black); /* Reverse gradient direction */
+}
+
+/* Login success card styling */
+.centered-card {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 25%;
+  background-color: rgba(255, 186, 73, 0.5); /* Transparent background using RGBA */
+  border-radius: 15px; /* Optional: Add rounded corners for a softer look */
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.25); /* Slightly deeper shadow */
+}
+
+/* Moving cart animation */
+.moving-cart {
+  width: 100px;
+  animation: moveCart 2s ease-in-out infinite;
+  position: relative;
+}
+
+/* Cart animation */
+@keyframes moveCart {
+  0% {
+    transform: translateX(-300px) translateY(0);
+    opacity: 0;
+  }
+  50% {
+    transform: translateX(0px) translateY(-30px);
+    opacity: 1;
+  }
+  100% {
+    transform: translateX(300px) translateY(0);
+    opacity: 0;
+  }
+}
+
+

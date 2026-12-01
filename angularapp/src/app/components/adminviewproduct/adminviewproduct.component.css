@@ -1,0 +1,232 @@
+/* Container */
+.container {
+  margin: 20px auto;
+  text-align: center;
+  background-color: none;
+}
+
+h2 {
+  color: #333;
+  margin-bottom: 20px;
+}
+
+/* Fullscreen overlay form */
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: none;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000; /* Ensures it appears above everything else */
+}
+
+.edit-form {
+  background: #fff;
+  padding: 30px;
+  border-radius: 10px;
+  width: 50%;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+.edit-form h3 {
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.edit-form label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: bold;
+}
+
+.edit-form input,
+.edit-form textarea,
+.edit-form select {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.edit-form .button-group {
+  display: flex;
+  justify-content: space-between;
+}
+
+.edit-form button {
+  padding: 10px 15px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.edit-form button:nth-child(1) {
+  background-color: #FFBA49;
+  color: white;
+}
+
+.edit-form button:nth-child(2) {
+  background-color: #dc3545;
+  color: white;
+}
+
+/* Blur Effect */
+.blur {
+  filter: blur(4px); /* Applies the blur */
+  pointer-events: none; /* Disables interaction with blurred elements */
+  opacity: 0.6;
+}
+
+/* Product Cards */
+.product-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  padding: 20px;
+}
+
+.product-card {
+  border: 1px solid #ddd;
+  padding: 15px;
+  border-radius: 8px;
+  background-color: #f9f9f9;
+  text-align: center;
+}
+
+.product-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+  transition: all 0.3s ease-in-out;
+  cursor: pointer;
+}.button-group {
+  margin-top: 10px;
+  display: flex;
+  justify-content: center;
+  gap: 10px; /* Adds spacing between buttons */
+}
+
+button {
+  padding: 8px 12px;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+/* Edit Button Styling */
+button:nth-child(1) {
+  background-color: #FFBA49;
+  color: white;
+}
+
+/* Delete Button Styling */
+button:nth-child(2) {
+  background-color: #dc3545;
+  color: white;
+}
+
+/* Hover Effects */
+button:nth-child(1):hover {
+  background-color: #EAA63F; /* Darker blue for edit button on hover */
+}
+
+button:nth-child(2):hover {
+  background-color: #b02a37; /* Darker red for delete button on hover */
+}
+.form-group {
+  display: flex;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.form-group label {
+  width: 150px; /* Adjust the width as needed */
+  margin-right: 10px;
+  font-weight: bold;
+}
+
+.form-group input,
+.form-group textarea,
+.form-group select {
+  flex: 1;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+.popup-overlay {
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: rgba(0, 0, 0, 0.6);
+}
+
+.popup {
+  background: white;
+  padding: 20px;
+  border-radius: 5px;
+  text-align: center;
+}
+
+.button-group button {
+  margin: 10px;
+}
+
+/* Blur effect on background when popup is visible */
+.blurred {
+  filter: blur(3px);
+}
+
+.product-image {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-top: 10px;
+}
+
+.product-card {
+  border: 1px solid #FFBA49;
+  padding: 15px;
+  border-radius: 8px;
+  background-color: #f9f9f9;
+  text-align: left; /* Aligns text to the left */
+
+}
+
+.product-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+  transition: all 0.3s ease-in-out;
+  cursor: pointer;
+}
+
+.product-card h3{
+  text-align: center;
+}
+
+.container h2{
+  color: #FFBA49;
+}
+
+.product-image {
+  width: 150px; /* Fixed width */
+  height: 150px; /* Fixed height */
+  object-fit: cover; /* Ensures the image fits within the defined dimensions without distortion */
+  border-radius: 8px; /* Adds rounded corners */
+  margin-top: 10px;
+  display: block; /* Ensures proper alignment inside the card */
+}
+
+
+.edit{
+  background-color: #FFBA49;
+}

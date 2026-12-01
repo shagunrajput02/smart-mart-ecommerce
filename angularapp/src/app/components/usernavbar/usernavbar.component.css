@@ -1,0 +1,101 @@
+/* Navbar Styling */
+.navbar {
+    background-color: #343a40; /* Same as admin navbar */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 70px;
+    padding: 0 20px;
+}
+
+/* Navbar Link Styles */
+.nav-link {
+    text-decoration: none;
+    transition: all 0.3s ease;
+    font-weight: 500;
+    color: white;
+}
+
+.nav-link:hover {
+    color: #ffcc00 !important; /* Admin hover color */
+    background-color: rgba(255, 255, 255, 0.1); /* Light transparent background */
+    transition: 0.3s ease-in-out;
+}
+
+/* Dropdown Menu */
+.nav-item:hover .dropdown-menu {
+    display: block;
+}
+
+.dropdown-menu {
+    position: absolute;
+    background-color: white;
+    border: 1px solid #ccc;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+/* Dropdown Items */
+.dropdown-item {
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.dropdown-item:hover {
+    background-color: rgba(222, 241, 17, 0.811); /* Admin dropdown hover effect */
+    color: white;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+    border-radius: 5px;
+}
+
+/* Logout Button */
+.logout {
+    background-color: #dc3545 !important; /* Same red color for logout */
+    padding: 5px 10px;
+    border-radius: 5px;
+}
+
+.logout:hover {
+    background-color: #a71d2a !important;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* Modal Styles */
+.logout-modal {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: white;
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    z-index: 1000;
+}
+
+.modal-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.modal-content button {
+    margin: 10px;
+}
+
+/* Background Blur Effect */
+body.modal-active {
+    backdrop-filter: blur(5px);
+}
+
+.bag-image{
+    width: 24px;
+}
+.edit{
+    background-color: #FFBA49;
+}
+
+
+svg {
+    fill: #FFBA49; /* Changes color to blue */
+  }
