@@ -43,6 +43,8 @@ public class UserServiceImpl implements UserService, UserDetailsService {
             if (existingUserByMobileNumber.isPresent()) {
                 throw new RuntimeException("Mobile number is already present");
             }
+                        // Public registration can only create normal users
+            user.setUserRole("USER");
 
             // Hash the password before saving
             BCryptPasswordEncoder encoder = new BCryptPasswordEncoder();
