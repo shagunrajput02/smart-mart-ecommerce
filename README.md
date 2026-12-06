@@ -194,3 +194,24 @@ GitHub: [@shagunrajput02](https://github.com/shagunrajput02)
 ## License
 
 MIT (add a `LICENSE` file to the repository).
+
+## ?? Application Screenshots
+
+### Home Page
+![Home Page](screenshots/home.png)
+
+### Login Page
+![Login Page](screenshots/login.png)
+
+### Shopping Cart
+![Cart](screenshots/cart.png)
+
+### Orders
+![Orders](screenshots/orders.png)
+
+### Admin - Add Product
+![Admin Add Product](screenshots/admin-add-product.png)
+
+### Admin - Orders
+![Admin Orders](screenshots/admin-orders.png)
+
